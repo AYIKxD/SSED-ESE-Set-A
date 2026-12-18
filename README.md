@@ -369,3 +369,7 @@ Demonstrate it by generating controlled 500 responses only if an endpoint causin
 - Output of all three PromQL queries
 - Four Grafana panels
 - Grafana alert rule and evaluation status
+
+## Student deployment report and screenshots
+
+See [`REPORT.md`](REPORT.md) for the Q1/Q2 deliverable and marking-scheme alignment, observed verification results, and screenshots extracted from the student-provided DOCX.
